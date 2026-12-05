@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>myliving 마이리빙 — 마마르떼 30 오일스킬렛 · 라파 402 VIP 골드</title>
-<meta name="description" content="myliving(마이리빙)이 소개하는 대표 상품 두 가지. 뚜껑까지 316Ti 스테인리스 마마르떼 30 오일스킬렛과 식약처 허가 3등급 의료기기 라파 402 VIP 골드. 네이버 스마트스토어와 쿠팡 마이샵에서 확인하세요.">
+<title>myliving 마이리빙 — 전체 상품 56종 · 마마르떼 · 라파 402</title>
+<meta name="description" content="myliving(마이리빙) 네이버 스마트스토어의 전체 상품 56종을 한자리에서. 316Ti 스테인리스 마마르떼 냄비·오일스킬렛, 식약처 허가 3등급 의료기기 라파 402 VIP 골드, 온열·뷰티·건강식품·침구까지. 주문은 네이버 스마트스토어와 쿠팡 마이샵에서.">
 <meta name="theme-color" content="#FBF7F1">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="myliving">
-<meta property="og:title" content="myliving 마이리빙 — 마마르떼 30 오일스킬렛 · 라파 402 VIP 골드">
-<meta property="og:description" content="부엌의 냄비 하나, 무릎 곁의 치료기 하나. myliving의 대표 상품 두 가지를 소개합니다.">
+<meta property="og:title" content="myliving 마이리빙 — 전체 상품 56종 · 마마르떼 · 라파 402">
+<meta property="og:description" content="부엌의 냄비부터 온열·뷰티·건강식품·침구까지. myliving이 판매하는 상품 56종을 종류별로 모았습니다.">
 <meta property="og:url" content="https://yosulsuper-ship-it.github.io/myliving/">
 <meta property="og:image" content="https://yosulsuper-ship-it.github.io/myliving/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -342,6 +342,67 @@
     .store-actions .btn{width:100%}
   }
 
+  /* ---------- catalog ---------- */
+  .catalog{padding-top:88px}
+  .catalog .sec-head p b{color:var(--ink-2);font-weight:500}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:40px}
+  .chip{
+    font-family:var(--sans);font-size:14px;line-height:1;color:var(--ink-2);
+    background:var(--white);border:1px solid var(--line);border-radius:100px;
+    padding:12px 18px;cursor:pointer;transition:background .18s ease,color .18s ease,border-color .18s ease;
+  }
+  .chip span{font-size:12px;color:var(--muted);margin-left:4px}
+  .chip:hover{border-color:rgba(167,109,52,.55);color:var(--brass-deep)}
+  .chip.is-on{background:var(--green);border-color:var(--green);color:#FBF7F1}
+  .chip.is-on span{color:#BCD0C3}
+  .cat-bar{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-top:30px;padding-top:20px;border-top:1px solid var(--line)}
+  .cat-count{font-size:13.5px;color:var(--muted);letter-spacing:.02em}
+  .cat-count b{font-family:var(--serif);font-size:16px;color:var(--brass-deep);font-weight:600}
+  .cat-note{font-size:12.5px;color:var(--muted);max-width:560px;line-height:1.65}
+  .p-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:26px}
+  .p-card{
+    background:var(--white);border:1px solid var(--line-2);border-radius:5px;overflow:hidden;
+    display:flex;flex-direction:column;
+    transition:box-shadow .22s ease,transform .22s ease,border-color .22s ease;
+  }
+  .p-card:hover{box-shadow:0 1px 2px rgba(34,30,26,.05),0 18px 34px -28px rgba(34,30,26,.45);transform:translateY(-2px);border-color:var(--line)}
+  .p-card[hidden]{display:none}
+  .p-media{display:block;background:#fff;padding:12px 12px 0;aspect-ratio:1/1;overflow:hidden}
+  .p-media img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+  .p-card:hover .p-media img{transform:scale(1.03)}
+  .p-body{padding:14px 15px 16px;display:flex;flex-direction:column;flex:1}
+  .p-cat{font-size:11px;letter-spacing:.06em;color:var(--brass-deep);background:var(--brass-soft);padding:4px 8px;border-radius:2px;align-self:flex-start}
+  .p-name{font-size:14.5px;font-weight:500;line-height:1.5;color:var(--ink);margin-top:10px;word-break:keep-all;overflow-wrap:break-word;
+    display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+  .p-name a:hover{color:var(--brass-deep)}
+  .p-price{margin-top:9px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;font-size:13px;color:var(--muted)}
+  .p-price strong{font-family:var(--serif);font-size:16.5px;font-weight:600;color:var(--ink);letter-spacing:-0.01em}
+  .p-old{text-decoration:line-through;color:#9C9083;font-size:12.5px}
+  .p-off{font-size:11.5px;font-weight:500;color:#A24B2A}
+  .p-ship{font-size:11.5px;color:var(--muted);margin-top:3px;margin-bottom:12px}
+  .p-btn{
+    margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:5px;
+    font-size:12.5px;font-weight:500;color:var(--brass-deep);border:1px solid rgba(167,109,52,.38);
+    border-radius:3px;padding:9px 8px;transition:background .18s ease,color .18s ease,border-color .18s ease;
+  }
+  .p-btn:hover{background:var(--brass-deep);border-color:var(--brass-deep);color:#fff}
+  .cat-legal{margin-top:34px;font-size:12.5px;line-height:1.75;color:var(--muted);background:#FBF9F5;border:1px solid var(--line-2);border-radius:3px;padding:13px 16px}
+  @media (max-width:1000px){
+    .p-grid{grid-template-columns:repeat(3,1fr)}
+  }
+  @media (max-width:820px){
+    .catalog{padding-top:60px}
+    .chips{margin-top:28px;gap:7px}
+    .chip{font-size:13px;padding:10px 14px}
+    .p-grid{grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}
+    .p-body{padding:12px 12px 14px}
+    .p-name{font-size:13.5px;-webkit-line-clamp:3}
+    .p-price strong{font-size:15px}
+    .p-btn{font-size:12px;padding:8px 6px}
+    .cat-bar{gap:6px}
+    .cat-note{display:none}
+  }
+
   /* ---------- footer ---------- */
   .site-foot{background:var(--cream-2);border-top:1px solid var(--line);padding:52px 0 46px}
   .foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:26px;align-items:flex-start}
@@ -372,6 +433,7 @@
     <nav class="head-nav" aria-label="주요 메뉴">
       <a href="#mamarte">마마르떼 오일스킬렛</a>
       <a href="#rafa">라파 402 VIP 골드</a>
+      <a href="#catalog">전체 상품</a>
       <a href="#store">스토어 안내</a>
     </nav>
     <a class="head-cta" href="https://smartstore.naver.com/hiliving" target="_blank" rel="noopener">스마트스토어</a>
@@ -387,12 +449,13 @@
       <h1 class="ko">매일 쓰는 물건은,<br><em>오래 쓰는 물건</em>으로.</h1>
       <p class="lede ko">
         부엌의 냄비 하나, 무릎 곁의 치료기 하나.
-        myliving이 소개하는 대표 상품 두 가지를 한자리에서 살펴보세요.
+        대표 상품 두 가지를 자세히 소개하고, 스토어에 있는 상품 56종을 종류별로 모았습니다.
         주문은 네이버 스마트스토어와 쿠팡 마이샵에서 하실 수 있습니다.
       </p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#mamarte">마마르떼 오일스킬렛 <span class="arw">↓</span></a>
         <a class="btn btn-ghost" href="#rafa">라파 402 VIP 골드 <span class="arw">↓</span></a>
+        <a class="btn btn-ghost" href="#catalog">전체 상품 56종 <span class="arw">↓</span></a>
       </div>
       <div class="hero-notes ko">
         <span>네이버 ID로 편리하고 안전한 주문</span>
@@ -637,22 +700,724 @@
     </div>
   </section>
 
+  <!-- ===== catalog ===== -->
+  <section class="section catalog" id="catalog">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">전체 상품</p>
+        <h2 class="ko">스토어의 상품을 한자리에</h2>
+        <p class="ko">네이버 스마트스토어 <b>myliving</b>에 올라와 있는 판매 상품 56종을 종류별로 모았습니다(2026년 12월 5일 기준). 분류를 눌러 골라 보시고, 사진이나 버튼을 누르면 그 상품의 스마트스토어 페이지로 이동합니다.</p>
+      </div>
+
+      <div class="chips ko" role="group" aria-label="상품 분류">
+        <button type="button" class="chip is-on" data-filter="전체" aria-pressed="true">전체 <span>56</span></button>
+        <button type="button" class="chip" data-filter="주방·마마르떼" aria-pressed="false">주방·마마르떼 <span>25</span></button>
+        <button type="button" class="chip" data-filter="건강·의료·온열" aria-pressed="false">건강·의료·온열 <span>5</span></button>
+        <button type="button" class="chip" data-filter="화장품·뷰티" aria-pressed="false">화장품·뷰티 <span>10</span></button>
+        <button type="button" class="chip" data-filter="건강식품" aria-pressed="false">건강식품 <span>8</span></button>
+        <button type="button" class="chip" data-filter="침구·생활" aria-pressed="false">침구·생활 <span>8</span></button>
+      </div>
+
+      <div class="cat-bar">
+        <p class="cat-count ko"><b id="catalogCount">56</b>개 상품</p>
+        <p class="cat-note ko">가격은 네이버 스마트스토어 판매가입니다. 할인·재고·배송 조건은 스토어 상품 페이지를 기준으로 합니다.</p>
+      </div>
+
+      <div class="p-grid" id="catalogGrid">
+        <article class="p-card" data-cat="건강식품">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/13415146040" target="_blank" rel="noopener" aria-label="엔트리 이뮨파워 맥스 에너지쥬스 물에 타먹는 비타민 — 스마트스토어에서 보기">
+            <img src="assets/products/13415146040.jpg" alt="엔트리 이뮨파워 맥스 에너지쥬스 물에 타먹는 비타민" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">건강식품</span>
+            <h3 class="p-name ko" title="엔트리 이뮨파워 맥스 에너지쥬스 물에 타먹는 비타민"><a href="https://smartstore.naver.com/hiliving/products/13415146040" target="_blank" rel="noopener">엔트리 이뮨파워 맥스 에너지쥬스 물에 타먹는 비타민</a></h3>
+            <p class="p-price ko"><strong>106,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/13415146040" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="건강식품">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/13415082791" target="_blank" rel="noopener" aria-label="엔트리 이뮨파워 맥스 4+1에너지쥬스 물에 타먹는 비타민 — 스마트스토어에서 보기">
+            <img src="assets/products/13415082791.jpg" alt="엔트리 이뮨파워 맥스 4+1에너지쥬스 물에 타먹는 비타민" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">건강식품</span>
+            <h3 class="p-name ko" title="엔트리 이뮨파워 맥스 4+1에너지쥬스 물에 타먹는 비타민"><a href="https://smartstore.naver.com/hiliving/products/13415082791" target="_blank" rel="noopener">엔트리 이뮨파워 맥스 4+1에너지쥬스 물에 타먹는 비타민</a></h3>
+            <p class="p-price ko"><strong>424,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/13415082791" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="화장품·뷰티">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12995973797" target="_blank" rel="noopener" aria-label="코어 에센셜 리블루 에멀전 — 스마트스토어에서 보기">
+            <img src="assets/products/12995973797.jpg" alt="코어 에센셜 리블루 에멀전" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">화장품·뷰티</span>
+            <h3 class="p-name ko" title="코어 에센셜 리블루 에멀전"><a href="https://smartstore.naver.com/hiliving/products/12995973797" target="_blank" rel="noopener">코어 에센셜 리블루 에멀전</a></h3>
+            <p class="p-price ko"><strong>33,500원</strong></p>
+            <p class="p-ship ko">배송비 3,000원</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12995973797" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="화장품·뷰티">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12995960618" target="_blank" rel="noopener" aria-label="코어 에센셜 리블루 수분 보습 세럼 — 스마트스토어에서 보기">
+            <img src="assets/products/12995960618.jpg" alt="코어 에센셜 리블루 수분 보습 세럼" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">화장품·뷰티</span>
+            <h3 class="p-name ko" title="코어 에센셜 리블루 수분 보습 세럼"><a href="https://smartstore.naver.com/hiliving/products/12995960618" target="_blank" rel="noopener">코어 에센셜 리블루 수분 보습 세럼</a></h3>
+            <p class="p-price ko"><strong>39,500원</strong></p>
+            <p class="p-ship ko">배송비 3,000원</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12995960618" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="화장품·뷰티">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12995930917" target="_blank" rel="noopener" aria-label="코어 에센셜 리블루 토너 — 스마트스토어에서 보기">
+            <img src="assets/products/12995930917.jpg" alt="코어 에센셜 리블루 토너" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">화장품·뷰티</span>
+            <h3 class="p-name ko" title="코어 에센셜 리블루 토너"><a href="https://smartstore.naver.com/hiliving/products/12995930917" target="_blank" rel="noopener">코어 에센셜 리블루 토너</a></h3>
+            <p class="p-price ko"><strong>32,000원</strong></p>
+            <p class="p-ship ko">배송비 3,000원</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12995930917" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="화장품·뷰티">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12995771654" target="_blank" rel="noopener" aria-label="코어 에센셜 리블루 세트 4종, 토너+세럼+에멀전+크림 — 스마트스토어에서 보기">
+            <img src="assets/products/12995771654.jpg" alt="코어 에센셜 리블루 세트 4종, 토너+세럼+에멀전+크림" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">화장품·뷰티</span>
+            <h3 class="p-name ko" title="코어 에센셜 리블루 세트 4종, 토너+세럼+에멀전+크림"><a href="https://smartstore.naver.com/hiliving/products/12995771654" target="_blank" rel="noopener">코어 에센셜 리블루 세트 4종, 토너+세럼+에멀전+크림</a></h3>
+            <p class="p-price ko"><strong>131,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12995771654" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="건강·의료·온열">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12700748349" target="_blank" rel="noopener" aria-label="［쉼］온후 GX 분리 그래핀 온열매트 하이리빙 온열기 — 스마트스토어에서 보기">
+            <img src="assets/products/12700748349.jpg" alt="［쉼］온후 GX 분리 그래핀 온열매트 하이리빙 온열기" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">건강·의료·온열</span>
+            <h3 class="p-name ko" title="［쉼］온후 GX 분리 그래핀 온열매트 하이리빙 온열기"><a href="https://smartstore.naver.com/hiliving/products/12700748349" target="_blank" rel="noopener">［쉼］온후 GX 분리 그래핀 온열매트 하이리빙 온열기</a></h3>
+            <p class="p-price ko"><strong>1,790,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12700748349" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="건강·의료·온열">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12674765475" target="_blank" rel="noopener" aria-label="Hools 훌스 음파 방석 케겔 운동 방석 — 스마트스토어에서 보기">
+            <img src="assets/products/12674765475.jpg" alt="Hools 훌스 음파 방석 케겔 운동 방석" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">건강·의료·온열</span>
+            <h3 class="p-name ko" title="Hools 훌스 음파 방석 케겔 운동 방석"><a href="https://smartstore.naver.com/hiliving/products/12674765475" target="_blank" rel="noopener">Hools 훌스 음파 방석 케겔 운동 방석</a></h3>
+            <p class="p-price ko"><strong>799,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12674765475" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12604118710" target="_blank" rel="noopener" aria-label="마마르떼 30 오일스킬렛 전기냄비 전기 쿠커 멀티 전골 볶음 찜 겸용 가정용 캠핑용 — 스마트스토어에서 보기">
+            <img src="assets/products/12604118710.jpg" alt="마마르떼 30 오일스킬렛 전기냄비 전기 쿠커 멀티 전골 볶음 찜 겸용 가정용 캠핑용" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 30 오일스킬렛 전기냄비 전기 쿠커 멀티 전골 볶음 찜 겸용 가정용 캠핑용"><a href="https://smartstore.naver.com/hiliving/products/12604118710" target="_blank" rel="noopener">마마르떼 30 오일스킬렛 전기냄비 전기 쿠커 멀티 전골 볶음 찜 겸용 가정용 캠핑용</a></h3>
+            <p class="p-price ko"><strong>950,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12604118710" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12604064794" target="_blank" rel="noopener" aria-label="마마르떼 그랜드 오일스킬렛+믹싱볼3종 /뚜껑까지 316ti — 스마트스토어에서 보기">
+            <img src="assets/products/12604064794.jpg" alt="마마르떼 그랜드 오일스킬렛+믹싱볼3종 /뚜껑까지 316ti" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 그랜드 오일스킬렛+믹싱볼3종 /뚜껑까지 316ti"><a href="https://smartstore.naver.com/hiliving/products/12604064794" target="_blank" rel="noopener">마마르떼 그랜드 오일스킬렛+믹싱볼3종 /뚜껑까지 316ti</a></h3>
+            <p class="p-price ko"><strong>4,500,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12604064794" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="건강·의료·온열">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12558331431" target="_blank" rel="noopener" aria-label="쉼 온후 GX 싱글S 하이리빙온열기 그래핀 온열 찜질 패드 — 스마트스토어에서 보기">
+            <img src="assets/products/12558331431.jpg" alt="쉼 온후 GX 싱글S 하이리빙온열기 그래핀 온열 찜질 패드" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">건강·의료·온열</span>
+            <h3 class="p-name ko" title="쉼 온후 GX 싱글S 하이리빙온열기 그래핀 온열 찜질 패드"><a href="https://smartstore.naver.com/hiliving/products/12558331431" target="_blank" rel="noopener">쉼 온후 GX 싱글S 하이리빙온열기 그래핀 온열 찜질 패드</a></h3>
+            <p class="p-price ko"><strong>1,440,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12558331431" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="건강식품">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12531442207" target="_blank" rel="noopener" aria-label="엔트리 커큐민 C3맥스 강황 추출물 4+1 — 스마트스토어에서 보기">
+            <img src="assets/products/12531442207.jpg" alt="엔트리 커큐민 C3맥스 강황 추출물 4+1" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">건강식품</span>
+            <h3 class="p-name ko" title="엔트리 커큐민 C3맥스 강황 추출물 4+1"><a href="https://smartstore.naver.com/hiliving/products/12531442207" target="_blank" rel="noopener">엔트리 커큐민 C3맥스 강황 추출물 4+1</a></h3>
+            <p class="p-price ko"><strong>400,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12531442207" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="건강식품">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12531425581" target="_blank" rel="noopener" aria-label="커큐민 강황 추출물 — 스마트스토어에서 보기">
+            <img src="assets/products/12531425581.jpg" alt="커큐민 강황 추출물" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">건강식품</span>
+            <h3 class="p-name ko" title="커큐민 강황 추출물"><a href="https://smartstore.naver.com/hiliving/products/12531425581" target="_blank" rel="noopener">커큐민 강황 추출물</a></h3>
+            <p class="p-price ko"><strong>100,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12531425581" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12531387838" target="_blank" rel="noopener" aria-label="마마르떼 16양수3+1 316Ti 양수냄비 하이리빙 프리미엄 냄비 — 스마트스토어에서 보기">
+            <img src="assets/products/12531387838.jpg" alt="마마르떼 16양수3+1 316Ti 양수냄비 하이리빙 프리미엄 냄비" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 16양수3+1 316Ti 양수냄비 하이리빙 프리미엄 냄비"><a href="https://smartstore.naver.com/hiliving/products/12531387838" target="_blank" rel="noopener">마마르떼 16양수3+1 316Ti 양수냄비 하이리빙 프리미엄 냄비</a></h3>
+            <p class="p-price ko"><strong>1,500,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12531387838" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12509374051" target="_blank" rel="noopener" aria-label="마마르떼 20냄비 3+1 316ti — 스마트스토어에서 보기">
+            <img src="assets/products/12509374051.jpg" alt="마마르떼 20냄비 3+1 316ti" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 20냄비 3+1 316ti"><a href="https://smartstore.naver.com/hiliving/products/12509374051" target="_blank" rel="noopener">마마르떼 20냄비 3+1 316ti</a></h3>
+            <p class="p-price ko"><strong>1,650,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12509374051" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12509368716" target="_blank" rel="noopener" aria-label="마마르떼 믹싱볼3종셋트 3+1 — 스마트스토어에서 보기">
+            <img src="assets/products/12509368716.jpg" alt="마마르떼 믹싱볼3종셋트 3+1" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 믹싱볼3종셋트 3+1"><a href="https://smartstore.naver.com/hiliving/products/12509368716" target="_blank" rel="noopener">마마르떼 믹싱볼3종셋트 3+1</a></h3>
+            <p class="p-price ko"><strong>654,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12509368716" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12509359511" target="_blank" rel="noopener" aria-label="마마르떼 믹싱볼 3종세트 — 스마트스토어에서 보기">
+            <img src="assets/products/12509359511.jpg" alt="마마르떼 믹싱볼 3종세트" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 믹싱볼 3종세트"><a href="https://smartstore.naver.com/hiliving/products/12509359511" target="_blank" rel="noopener">마마르떼 믹싱볼 3종세트</a></h3>
+            <p class="p-price ko"><strong>218,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12509359511" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/12217400333" target="_blank" rel="noopener" aria-label="(특별행사) 316TI 마마르떼 마스터세트+24후라이팬추가+ 24찜기 스텐 인덕션 냄비세트 — 스마트스토어에서 보기">
+            <img src="assets/products/12217400333.jpg" alt="(특별행사) 316TI 마마르떼 마스터세트+24후라이팬추가+ 24찜기 스텐 인덕션 냄비세트" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="(특별행사) 316TI 마마르떼 마스터세트+24후라이팬추가+ 24찜기 스텐 인덕션 냄비세트"><a href="https://smartstore.naver.com/hiliving/products/12217400333" target="_blank" rel="noopener">(특별행사) 316TI 마마르떼 마스터세트+24후라이팬추가+ 24찜기 스텐 인덕션 냄비세트</a></h3>
+            <p class="p-price ko"><strong>2,800,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/12217400333" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="건강·의료·온열">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/11966613486" target="_blank" rel="noopener" aria-label="라파402VIP골드 슬관절 퇴행성관절염 레이저치료기 — 스마트스토어에서 보기">
+            <img src="assets/products/11966613486.jpg" alt="라파402VIP골드 슬관절 퇴행성관절염 레이저치료기" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">건강·의료·온열</span>
+            <h3 class="p-name ko" title="라파402VIP골드 슬관절 퇴행성관절염 레이저치료기"><a href="https://smartstore.naver.com/hiliving/products/11966613486" target="_blank" rel="noopener">라파402VIP골드 슬관절 퇴행성관절염 레이저치료기</a></h3>
+            <p class="p-price ko"><strong>1,540,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/11966613486" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/11496848229" target="_blank" rel="noopener" aria-label="1인가구 마마르떼 인덕션 냄비 세트 316ti 퍼스널+터너 — 스마트스토어에서 보기">
+            <img src="assets/products/11496848229.jpg" alt="1인가구 마마르떼 인덕션 냄비 세트 316ti 퍼스널+터너" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="1인가구 마마르떼 인덕션 냄비 세트 316ti 퍼스널+터너"><a href="https://smartstore.naver.com/hiliving/products/11496848229" target="_blank" rel="noopener">1인가구 마마르떼 인덕션 냄비 세트 316ti 퍼스널+터너</a></h3>
+            <p class="p-price ko"><strong>905,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/11496848229" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="화장품·뷰티">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/11450676019" target="_blank" rel="noopener" aria-label="리쥬톡샷 불독살 이중턱 아이백 미간주름개선 미백케어 — 스마트스토어에서 보기">
+            <img src="assets/products/11450676019.jpg" alt="리쥬톡샷 불독살 이중턱 아이백 미간주름개선 미백케어" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">화장품·뷰티</span>
+            <h3 class="p-name ko" title="리쥬톡샷 불독살 이중턱 아이백 미간주름개선 미백케어"><a href="https://smartstore.naver.com/hiliving/products/11450676019" target="_blank" rel="noopener">리쥬톡샷 불독살 이중턱 아이백 미간주름개선 미백케어</a></h3>
+            <p class="p-price ko"><strong>265,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/11450676019" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="화장품·뷰티">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/11419926121" target="_blank" rel="noopener" aria-label="리쥬톡샷 불독살 이중턱 미간 주름 개선 탄력 앰플 세럼 — 스마트스토어에서 보기">
+            <img src="assets/products/11419926121.jpg" alt="리쥬톡샷 불독살 이중턱 미간 주름 개선 탄력 앰플 세럼" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">화장품·뷰티</span>
+            <h3 class="p-name ko" title="리쥬톡샷 불독살 이중턱 미간 주름 개선 탄력 앰플 세럼"><a href="https://smartstore.naver.com/hiliving/products/11419926121" target="_blank" rel="noopener">리쥬톡샷 불독살 이중턱 미간 주름 개선 탄력 앰플 세럼</a></h3>
+            <p class="p-price ko"><span class="p-old">139,000원</span><strong>99,000원</strong><span class="p-off">28%</span></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/11419926121" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="화장품·뷰티">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/11419916434" target="_blank" rel="noopener" aria-label="리쥬톡샷 3개 불독살 이중턱 미간 주름 개선 탄력 앰플 세럼 — 스마트스토어에서 보기">
+            <img src="assets/products/11419916434.jpg" alt="리쥬톡샷 3개 불독살 이중턱 미간 주름 개선 탄력 앰플 세럼" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">화장품·뷰티</span>
+            <h3 class="p-name ko" title="리쥬톡샷 3개 불독살 이중턱 미간 주름 개선 탄력 앰플 세럼"><a href="https://smartstore.naver.com/hiliving/products/11419916434" target="_blank" rel="noopener">리쥬톡샷 3개 불독살 이중턱 미간 주름 개선 탄력 앰플 세럼</a></h3>
+            <p class="p-price ko"><span class="p-old">417,000원</span><strong>297,000원</strong><span class="p-off">28%</span></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/11419916434" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="화장품·뷰티">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/11419898536" target="_blank" rel="noopener" aria-label="리쥬톡샷2개+엑샤뷰티(텐마지) 중주파 불독살 이중턱 미간주름개선 — 스마트스토어에서 보기">
+            <img src="assets/products/11419898536.jpg" alt="리쥬톡샷2개+엑샤뷰티(텐마지) 중주파 불독살 이중턱 미간주름개선" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">화장품·뷰티</span>
+            <h3 class="p-name ko" title="리쥬톡샷2개+엑샤뷰티(텐마지) 중주파 불독살 이중턱 미간주름개선"><a href="https://smartstore.naver.com/hiliving/products/11419898536" target="_blank" rel="noopener">리쥬톡샷2개+엑샤뷰티(텐마지) 중주파 불독살 이중턱 미간주름개선</a></h3>
+            <p class="p-price ko"><span class="p-old">543,000원</span><strong>490,000원</strong><span class="p-off">9%</span></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/11419898536" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="건강식품">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/11419826224" target="_blank" rel="noopener" aria-label="메타엑티브13병 — 스마트스토어에서 보기">
+            <img src="assets/products/11419826224.jpg" alt="메타엑티브13병" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">건강식품</span>
+            <h3 class="p-name ko" title="메타엑티브13병"><a href="https://smartstore.naver.com/hiliving/products/11419826224" target="_blank" rel="noopener">메타엑티브13병</a></h3>
+            <p class="p-price ko"><strong>720,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/11419826224" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="건강식품">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/11419805703" target="_blank" rel="noopener" aria-label="메타엑티브6병 — 스마트스토어에서 보기">
+            <img src="assets/products/11419805703.jpg" alt="메타엑티브6병" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">건강식품</span>
+            <h3 class="p-name ko" title="메타엑티브6병"><a href="https://smartstore.naver.com/hiliving/products/11419805703" target="_blank" rel="noopener">메타엑티브6병</a></h3>
+            <p class="p-price ko"><span class="p-old">434,000원</span><strong>310,000원</strong><span class="p-off">28%</span></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/11419805703" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="건강식품">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/11419784064" target="_blank" rel="noopener" aria-label="메타엑티브 2병 L14 콤플렉스 50g 프로바이오틱스 포스트바이오틱스 엘포틴 유산균 — 스마트스토어에서 보기">
+            <img src="assets/products/11419784064.jpg" alt="메타엑티브 2병 L14 콤플렉스 50g 프로바이오틱스 포스트바이오틱스 엘포틴 유산균" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">건강식품</span>
+            <h3 class="p-name ko" title="메타엑티브 2병 L14 콤플렉스 50g 프로바이오틱스 포스트바이오틱스 엘포틴 유산균"><a href="https://smartstore.naver.com/hiliving/products/11419784064" target="_blank" rel="noopener">메타엑티브 2병 L14 콤플렉스 50g 프로바이오틱스 포스트바이오틱스 엘포틴 유산균</a></h3>
+            <p class="p-price ko"><strong>124,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/11419784064" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="건강식품">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/11419744624" target="_blank" rel="noopener" aria-label="메타엑티브1 엘포틴 유산균 — 스마트스토어에서 보기">
+            <img src="assets/products/11419744624.jpg" alt="메타엑티브1 엘포틴 유산균" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">건강식품</span>
+            <h3 class="p-name ko" title="메타엑티브1 엘포틴 유산균"><a href="https://smartstore.naver.com/hiliving/products/11419744624" target="_blank" rel="noopener">메타엑티브1 엘포틴 유산균</a></h3>
+            <p class="p-price ko"><span class="p-old">92,000원</span><strong>62,000원</strong><span class="p-off">32%</span></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/11419744624" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/11208463049" target="_blank" rel="noopener" aria-label="316ti 마마르떼 그랜드마스터세트+믹싱볼 /뚜껑까지 316ti — 스마트스토어에서 보기">
+            <img src="assets/products/11208463049.jpg" alt="316ti 마마르떼 그랜드마스터세트+믹싱볼 /뚜껑까지 316ti" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="316ti 마마르떼 그랜드마스터세트+믹싱볼 /뚜껑까지 316ti"><a href="https://smartstore.naver.com/hiliving/products/11208463049" target="_blank" rel="noopener">316ti 마마르떼 그랜드마스터세트+믹싱볼 /뚜껑까지 316ti</a></h3>
+            <p class="p-price ko"><strong>3,600,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/11208463049" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/11208447332" target="_blank" rel="noopener" aria-label="마마르떼 그랜드 마스터세트+믹싱볼3종 /뚜껑까지 316ti — 스마트스토어에서 보기">
+            <img src="assets/products/11208447332.jpg" alt="마마르떼 그랜드 마스터세트+믹싱볼3종 /뚜껑까지 316ti" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 그랜드 마스터세트+믹싱볼3종 /뚜껑까지 316ti"><a href="https://smartstore.naver.com/hiliving/products/11208447332" target="_blank" rel="noopener">마마르떼 그랜드 마스터세트+믹싱볼3종 /뚜껑까지 316ti</a></h3>
+            <p class="p-price ko"><strong>3,600,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/11208447332" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/9799480518" target="_blank" rel="noopener" aria-label="마마르떼 24 커버 316ti뚜껑 하이리빙 냄비 스테인리스 전용 뚜껑 — 스마트스토어에서 보기">
+            <img src="assets/products/9799480518.jpg" alt="마마르떼 24 커버 316ti뚜껑 하이리빙 냄비 스테인리스 전용 뚜껑" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 24 커버 316ti뚜껑 하이리빙 냄비 스테인리스 전용 뚜껑"><a href="https://smartstore.naver.com/hiliving/products/9799480518" target="_blank" rel="noopener">마마르떼 24 커버 316ti뚜껑 하이리빙 냄비 스테인리스 전용 뚜껑</a></h3>
+            <p class="p-price ko"><strong>95,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/9799480518" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/9799460219" target="_blank" rel="noopener" aria-label="마마르떼 28 돔형 커버(뚜껑) 하이리빙 냄비 316TI 스테인리스 주방조리용 — 스마트스토어에서 보기">
+            <img src="assets/products/9799460219.jpg" alt="마마르떼 28 돔형 커버(뚜껑) 하이리빙 냄비 316TI 스테인리스 주방조리용" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 28 돔형 커버(뚜껑) 하이리빙 냄비 316TI 스테인리스 주방조리용"><a href="https://smartstore.naver.com/hiliving/products/9799460219" target="_blank" rel="noopener">마마르떼 28 돔형 커버(뚜껑) 하이리빙 냄비 316TI 스테인리스 주방조리용</a></h3>
+            <p class="p-price ko"><strong>110,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/9799460219" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/9799408133" target="_blank" rel="noopener" aria-label="24뚜껑추가+ 1인 스텐 냄비 세트 마마르떼 316TI+터너증정 — 스마트스토어에서 보기">
+            <img src="assets/products/9799408133.jpg" alt="24뚜껑추가+ 1인 스텐 냄비 세트 마마르떼 316TI+터너증정" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="24뚜껑추가+ 1인 스텐 냄비 세트 마마르떼 316TI+터너증정"><a href="https://smartstore.naver.com/hiliving/products/9799408133" target="_blank" rel="noopener">24뚜껑추가+ 1인 스텐 냄비 세트 마마르떼 316TI+터너증정</a></h3>
+            <p class="p-price ko"><strong>1,000,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/9799408133" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/9799344779" target="_blank" rel="noopener" aria-label="마마르떼 퍼스널세트+터너 인덕션 냄비 세트 — 스마트스토어에서 보기">
+            <img src="assets/products/9799344779.jpg" alt="마마르떼 퍼스널세트+터너 인덕션 냄비 세트" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 퍼스널세트+터너 인덕션 냄비 세트"><a href="https://smartstore.naver.com/hiliving/products/9799344779" target="_blank" rel="noopener">마마르떼 퍼스널세트+터너 인덕션 냄비 세트</a></h3>
+            <p class="p-price ko"><strong>905,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/9799344779" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/9799219751" target="_blank" rel="noopener" aria-label="(특별행사)316TI 마마르떼 마스터세트+24스티머 — 스마트스토어에서 보기">
+            <img src="assets/products/9799219751.jpg" alt="(특별행사)316TI 마마르떼 마스터세트+24스티머" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="(특별행사)316TI 마마르떼 마스터세트+24스티머"><a href="https://smartstore.naver.com/hiliving/products/9799219751" target="_blank" rel="noopener">(특별행사)316TI 마마르떼 마스터세트+24스티머</a></h3>
+            <p class="p-price ko"><strong>2,600,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/9799219751" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8274932160" target="_blank" rel="noopener" aria-label="마마르떼 MAMARTE 탈부착 짧은 핸들 X2ea — 스마트스토어에서 보기">
+            <img src="assets/products/8274932160.jpg" alt="마마르떼 MAMARTE 탈부착 짧은 핸들 X2ea" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 MAMARTE 탈부착 짧은 핸들 X2ea"><a href="https://smartstore.naver.com/hiliving/products/8274932160" target="_blank" rel="noopener">마마르떼 MAMARTE 탈부착 짧은 핸들 X2ea</a></h3>
+            <p class="p-price ko"><strong>49,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8274932160" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8274916021" target="_blank" rel="noopener" aria-label="마마르떼 MAMARTE 탈부착 긴핸들 — 스마트스토어에서 보기">
+            <img src="assets/products/8274916021.jpg" alt="마마르떼 MAMARTE 탈부착 긴핸들" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 MAMARTE 탈부착 긴핸들"><a href="https://smartstore.naver.com/hiliving/products/8274916021" target="_blank" rel="noopener">마마르떼 MAMARTE 탈부착 긴핸들</a></h3>
+            <p class="p-price ko"><strong>37,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8274916021" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8274904751" target="_blank" rel="noopener" aria-label="마마르떼 28궁중팬 웍 316Ti 하이리빙 프리미엄냄비 MAMARTE — 스마트스토어에서 보기">
+            <img src="assets/products/8274904751.jpg" alt="마마르떼 28궁중팬 웍 316Ti 하이리빙 프리미엄냄비 MAMARTE" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 28궁중팬 웍 316Ti 하이리빙 프리미엄냄비 MAMARTE"><a href="https://smartstore.naver.com/hiliving/products/8274904751" target="_blank" rel="noopener">마마르떼 28궁중팬 웍 316Ti 하이리빙 프리미엄냄비 MAMARTE</a></h3>
+            <p class="p-price ko"><strong>570,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8274904751" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8274893001" target="_blank" rel="noopener" aria-label="마마르떼 24전골냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE — 스마트스토어에서 보기">
+            <img src="assets/products/8274893001.jpg" alt="마마르떼 24전골냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 24전골냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE"><a href="https://smartstore.naver.com/hiliving/products/8274893001" target="_blank" rel="noopener">마마르떼 24전골냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE</a></h3>
+            <p class="p-price ko"><strong>560,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8274893001" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8274882905" target="_blank" rel="noopener" aria-label="마마르떼 24양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE — 스마트스토어에서 보기">
+            <img src="assets/products/8274882905.jpg" alt="마마르떼 24양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 24양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE"><a href="https://smartstore.naver.com/hiliving/products/8274882905" target="_blank" rel="noopener">마마르떼 24양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE</a></h3>
+            <p class="p-price ko"><strong>610,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8274882905" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8274872705" target="_blank" rel="noopener" aria-label="마마르떼 16양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE — 스마트스토어에서 보기">
+            <img src="assets/products/8274872705.jpg" alt="마마르떼 16양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 16양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE"><a href="https://smartstore.naver.com/hiliving/products/8274872705" target="_blank" rel="noopener">마마르떼 16양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE</a></h3>
+            <p class="p-price ko"><strong>500,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8274872705" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8274864001" target="_blank" rel="noopener" aria-label="마마르떼 20양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE — 스마트스토어에서 보기">
+            <img src="assets/products/8274864001.jpg" alt="마마르떼 20양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 20양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE"><a href="https://smartstore.naver.com/hiliving/products/8274864001" target="_blank" rel="noopener">마마르떼 20양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE</a></h3>
+            <p class="p-price ko"><strong>550,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8274864001" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8274518423" target="_blank" rel="noopener" aria-label="마마르떼 28프라이팬 하이리빙 후라이팬 — 스마트스토어에서 보기">
+            <img src="assets/products/8274518423.jpg" alt="마마르떼 28프라이팬 하이리빙 후라이팬" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="마마르떼 28프라이팬 하이리빙 후라이팬"><a href="https://smartstore.naver.com/hiliving/products/8274518423" target="_blank" rel="noopener">마마르떼 28프라이팬 하이리빙 후라이팬</a></h3>
+            <p class="p-price ko"><strong>570,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8274518423" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8176394556" target="_blank" rel="noopener" aria-label="316ti 마마르떼 스타터세트 하이리빙냄비 — 스마트스토어에서 보기">
+            <img src="assets/products/8176394556.jpg" alt="316ti 마마르떼 스타터세트 하이리빙냄비" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="316ti 마마르떼 스타터세트 하이리빙냄비"><a href="https://smartstore.naver.com/hiliving/products/8176394556" target="_blank" rel="noopener">316ti 마마르떼 스타터세트 하이리빙냄비</a></h3>
+            <p class="p-price ko"><strong>1,560,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8176394556" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="주방·마마르떼">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8176109488" target="_blank" rel="noopener" aria-label="(특별행사)316ti 마마르떼 마스터세트+16냄비+24찜기 9종 — 스마트스토어에서 보기">
+            <img src="assets/products/8176109488.jpg" alt="(특별행사)316ti 마마르떼 마스터세트+16냄비+24찜기 9종" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">주방·마마르떼</span>
+            <h3 class="p-name ko" title="(특별행사)316ti 마마르떼 마스터세트+16냄비+24찜기 9종"><a href="https://smartstore.naver.com/hiliving/products/8176109488" target="_blank" rel="noopener">(특별행사)316ti 마마르떼 마스터세트+16냄비+24찜기 9종</a></h3>
+            <p class="p-price ko"><strong>2,800,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8176109488" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="침구·생활">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8087823214" target="_blank" rel="noopener" aria-label="써큐케어 하이리빙 이불커버Q — 스마트스토어에서 보기">
+            <img src="assets/products/8087823214.jpg" alt="써큐케어 하이리빙 이불커버Q" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">침구·생활</span>
+            <h3 class="p-name ko" title="써큐케어 하이리빙 이불커버Q"><a href="https://smartstore.naver.com/hiliving/products/8087823214" target="_blank" rel="noopener">써큐케어 하이리빙 이불커버Q</a></h3>
+            <p class="p-price ko"><strong>214,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8087823214" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="침구·생활">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8087749203" target="_blank" rel="noopener" aria-label="하이리빙이불Q+커버Q 써큐케어 플래티늄 구스다운 — 스마트스토어에서 보기">
+            <img src="assets/products/8087749203.jpg" alt="하이리빙이불Q+커버Q 써큐케어 플래티늄 구스다운" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">침구·생활</span>
+            <h3 class="p-name ko" title="하이리빙이불Q+커버Q 써큐케어 플래티늄 구스다운"><a href="https://smartstore.naver.com/hiliving/products/8087749203" target="_blank" rel="noopener">하이리빙이불Q+커버Q 써큐케어 플래티늄 구스다운</a></h3>
+            <p class="p-price ko"><strong>1,198,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8087749203" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="침구·생활">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8087738467" target="_blank" rel="noopener" aria-label="하이리빙이불S+커버S 써큐케어 플래티늄 구스다운 — 스마트스토어에서 보기">
+            <img src="assets/products/8087738467.jpg" alt="하이리빙이불S+커버S 써큐케어 플래티늄 구스다운" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">침구·생활</span>
+            <h3 class="p-name ko" title="하이리빙이불S+커버S 써큐케어 플래티늄 구스다운"><a href="https://smartstore.naver.com/hiliving/products/8087738467" target="_blank" rel="noopener">하이리빙이불S+커버S 써큐케어 플래티늄 구스다운</a></h3>
+            <p class="p-price ko"><strong>1,040,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8087738467" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="침구·생활">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8087226738" target="_blank" rel="noopener" aria-label="하이리빙이불 써큐케어 플래티늄 구스다운S 폴란드산거위털이불 — 스마트스토어에서 보기">
+            <img src="assets/products/8087226738.jpg" alt="하이리빙이불 써큐케어 플래티늄 구스다운S 폴란드산거위털이불" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">침구·생활</span>
+            <h3 class="p-name ko" title="하이리빙이불 써큐케어 플래티늄 구스다운S 폴란드산거위털이불"><a href="https://smartstore.naver.com/hiliving/products/8087226738" target="_blank" rel="noopener">하이리빙이불 써큐케어 플래티늄 구스다운S 폴란드산거위털이불</a></h3>
+            <p class="p-price ko"><strong>860,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8087226738" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="침구·생활">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8087211190" target="_blank" rel="noopener" aria-label="하이리빙이불 써큐케어 구스다운Q 폴란드산거위털이불 — 스마트스토어에서 보기">
+            <img src="assets/products/8087211190.jpg" alt="하이리빙이불 써큐케어 구스다운Q 폴란드산거위털이불" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">침구·생활</span>
+            <h3 class="p-name ko" title="하이리빙이불 써큐케어 구스다운Q 폴란드산거위털이불"><a href="https://smartstore.naver.com/hiliving/products/8087211190" target="_blank" rel="noopener">하이리빙이불 써큐케어 구스다운Q 폴란드산거위털이불</a></h3>
+            <p class="p-price ko"><strong>990,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8087211190" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="침구·생활">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8086949865" target="_blank" rel="noopener" aria-label="하이리빙이불 써큐케어 플래티늄 구스다운K — 스마트스토어에서 보기">
+            <img src="assets/products/8086949865.jpg" alt="하이리빙이불 써큐케어 플래티늄 구스다운K" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">침구·생활</span>
+            <h3 class="p-name ko" title="하이리빙이불 써큐케어 플래티늄 구스다운K"><a href="https://smartstore.naver.com/hiliving/products/8086949865" target="_blank" rel="noopener">하이리빙이불 써큐케어 플래티늄 구스다운K</a></h3>
+            <p class="p-price ko"><strong>1,110,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8086949865" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="침구·생활">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/8028685835" target="_blank" rel="noopener" aria-label="하이리빙세탁전처리제 얼룩제거 흰옷 셔츠깃 찌든때 — 스마트스토어에서 보기">
+            <img src="assets/products/8028685835.jpg" alt="하이리빙세탁전처리제 얼룩제거 흰옷 셔츠깃 찌든때" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">침구·생활</span>
+            <h3 class="p-name ko" title="하이리빙세탁전처리제 얼룩제거 흰옷 셔츠깃 찌든때"><a href="https://smartstore.naver.com/hiliving/products/8028685835" target="_blank" rel="noopener">하이리빙세탁전처리제 얼룩제거 흰옷 셔츠깃 찌든때</a></h3>
+            <p class="p-price ko"><strong>10,200원</strong></p>
+            <p class="p-ship ko">배송비 3,000원</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/8028685835" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="건강·의료·온열">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/7958177868" target="_blank" rel="noopener" aria-label="하이리빙 멀티 돔 플러스 열 돔 사우나 찜질기 — 스마트스토어에서 보기">
+            <img src="assets/products/7958177868.jpg" alt="하이리빙 멀티 돔 플러스 열 돔 사우나 찜질기" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">건강·의료·온열</span>
+            <h3 class="p-name ko" title="하이리빙 멀티 돔 플러스 열 돔 사우나 찜질기"><a href="https://smartstore.naver.com/hiliving/products/7958177868" target="_blank" rel="noopener">하이리빙 멀티 돔 플러스 열 돔 사우나 찜질기</a></h3>
+            <p class="p-price ko"><strong>1,560,000원</strong></p>
+            <p class="p-ship ko">무료배송</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/7958177868" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="화장품·뷰티">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/5023028900" target="_blank" rel="noopener" aria-label="하이리빙수분크림 워터풀크림 리블루크림 물광크림 떼즈블랑 보습 살라키아마린 하와이 심층해양수 하이드레이팅 고분자 아쿠아포린 히아루론산 — 스마트스토어에서 보기">
+            <img src="assets/products/5023028900.jpg" alt="하이리빙수분크림 워터풀크림 리블루크림 물광크림 떼즈블랑 보습 살라키아마린 하와이 심층해양수 하이드레이팅 고분자 아쿠아포린 히아루론산" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">화장품·뷰티</span>
+            <h3 class="p-name ko" title="하이리빙수분크림 워터풀크림 리블루크림 물광크림 떼즈블랑 보습 살라키아마린 하와이 심층해양수 하이드레이팅 고분자 아쿠아포린 히아루론산"><a href="https://smartstore.naver.com/hiliving/products/5023028900" target="_blank" rel="noopener">하이리빙수분크림 워터풀크림 리블루크림 물광크림 떼즈블랑 보습 살라키아마린 하와이 심층해양수 하이드레이팅 고분자 아쿠아포린 히아루론산</a></h3>
+            <p class="p-price ko"><strong>35,000원</strong></p>
+            <p class="p-ship ko">배송비 3,000원</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/5023028900" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="침구·생활">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/4979484708" target="_blank" rel="noopener" aria-label="닥터브라이트 홈 스케일링 이중 미세모 항균 살균 은나노 칫솔 — 스마트스토어에서 보기">
+            <img src="assets/products/4979484708.jpg" alt="닥터브라이트 홈 스케일링 이중 미세모 항균 살균 은나노 칫솔" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">침구·생활</span>
+            <h3 class="p-name ko" title="닥터브라이트 홈 스케일링 이중 미세모 항균 살균 은나노 칫솔"><a href="https://smartstore.naver.com/hiliving/products/4979484708" target="_blank" rel="noopener">닥터브라이트 홈 스케일링 이중 미세모 항균 살균 은나노 칫솔</a></h3>
+            <p class="p-price ko"><strong>12,000원</strong></p>
+            <p class="p-ship ko">배송비 3,000원</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/4979484708" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="p-card" data-cat="화장품·뷰티">
+          <a class="p-media" href="https://smartstore.naver.com/hiliving/products/4979459448" target="_blank" rel="noopener" aria-label="위쎄네이처헤어스피드컬러 3종 저자극 윤기부여 모든모발 하이리빙염색약 — 스마트스토어에서 보기">
+            <img src="assets/products/4979459448.jpg" alt="위쎄네이처헤어스피드컬러 3종 저자극 윤기부여 모든모발 하이리빙염색약" width="640" height="640" loading="lazy" decoding="async">
+          </a>
+          <div class="p-body">
+            <span class="p-cat">화장품·뷰티</span>
+            <h3 class="p-name ko" title="위쎄네이처헤어스피드컬러 3종 저자극 윤기부여 모든모발 하이리빙염색약"><a href="https://smartstore.naver.com/hiliving/products/4979459448" target="_blank" rel="noopener">위쎄네이처헤어스피드컬러 3종 저자극 윤기부여 모든모발 하이리빙염색약</a></h3>
+            <p class="p-price ko"><strong>12,000원</strong></p>
+            <p class="p-ship ko">배송비 3,000원</p>
+            <a class="p-btn" href="https://smartstore.naver.com/hiliving/products/4979459448" target="_blank" rel="noopener">스마트스토어에서 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+
+      <p class="cat-legal ko">의료기기(라파 402 등)·건강기능식품·화장품은 스토어에 표시된 상품명과 가격만 안내하며, 이 페이지는 효능·효과를 보증하지 않습니다. 의료기기는 ‘사용상의 주의사항’과 ‘사용방법’을 잘 읽고 사용하십시오.</p>
+    </div>
+  </section>
+
   <!-- ===== store ===== -->
   <section class="store" id="store">
     <div class="wrap">
       <p class="kicker">스토어 안내</p>
       <h2 class="ko">myliving에서 주문하시면</h2>
       <p class="intro ko">
-        두 상품 모두 네이버 스마트스토어 <b>myliving</b>과 쿠팡 마이샵 <b>(주)준본</b>에서 판매하고 있습니다.
+        상품은 네이버 스마트스토어 <b>myliving</b>과 쿠팡 마이샵 <b>(주)준본</b>에서 판매하고 있습니다.
         네이버 ID로 주문하시면 결제와 배송 조회를 한 곳에서 하실 수 있습니다.
-        냄비·건강 제품을 한 번에 둘러보시려면 <b>생활/건강</b> 카테고리를 이용하세요.
+        이 페이지에서는 위의 <b>전체 상품</b>에서 56종을 종류별로, 스토어에서는 <b>생활/건강</b> 카테고리에서 냄비·건강 제품을 한 번에 둘러보실 수 있습니다.
       </p>
 
       <ul class="steps">
         <li>
           <p class="n">01</p>
           <h3 class="ko">상품 살펴보기</h3>
-          <p class="ko">이 페이지에서 두 상품의 특징과 가격을 확인하세요.</p>
+          <p class="ko">이 페이지에서 상품의 특징과 가격을 확인하세요.</p>
         </li>
         <li>
           <p class="n">02</p>
@@ -693,6 +1458,7 @@
       <nav class="foot-links ko" aria-label="바로가기">
         <a href="#mamarte">마마르떼 30 오일스킬렛</a>
         <a href="#rafa">라파 402 VIP 골드</a>
+        <a href="#catalog">전체 상품 56종</a>
         <a href="https://smartstore.naver.com/hiliving" target="_blank" rel="noopener">네이버 스마트스토어</a>
         <a href="https://smartstore.naver.com/hiliving/category/50000008" target="_blank" rel="noopener">생활/건강 카테고리</a>
         <a href="https://shop.coupang.com/A00877477" target="_blank" rel="noopener">쿠팡 마이샵 ((주)준본)</a>
@@ -700,7 +1466,7 @@
     </div>
 
     <div class="foot-notes ko">
-      <p>이 페이지는 myliving의 대표 상품을 소개하기 위한 안내 페이지입니다. <strong>가격·재고·배송 등 거래 조건은 각 스토어(네이버 스마트스토어·쿠팡 마이샵)의 상품 페이지를 기준으로 합니다.</strong></p>
+      <p>이 페이지는 myliving이 판매하는 상품을 소개하기 위한 안내 페이지입니다. <strong>가격·재고·배송 등 거래 조건은 각 스토어(네이버 스마트스토어·쿠팡 마이샵)의 상품 페이지를 기준으로 합니다.</strong></p>
       <p>라파 402 VIP 골드는 '의료기기'이며, '사용상의 주의사항'과 '사용방법'을 잘 읽고 사용하십시오.</p>
       <p class="copy">© 2026 myliving. All rights reserved.</p>
     </div>
@@ -711,17 +1477,145 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "myliving 대표 상품",
+  "name": "myliving 전체 상품",
+  "numberOfItems": 56,
   "itemListElement": [
     {
       "@type": "ListItem",
       "position": 1,
       "item": {
         "@type": "Product",
-        "name": "마마르떼 30 오일스킬렛",
-        "description": "뚜껑까지 위생적인 316Ti 스테인리스, 40~250℃ 정밀 온도 조절, 전골·볶음·찜·구이 멀티 조리, 가정용·캠핑용 겸용",
-        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/mamarte-skillet.jpg",
-        "brand": {"@type": "Brand", "name": "마마르떼"},
+        "name": "엔트리 이뮨파워 맥스 에너지쥬스 물에 타먹는 비타민",
+        "category": "건강식품",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/13415146040.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "106000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/13415146040"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "엔트리 이뮨파워 맥스 4+1에너지쥬스 물에 타먹는 비타민",
+        "category": "건강식품",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/13415082791.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "424000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/13415082791"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "코어 에센셜 리블루 에멀전",
+        "category": "화장품·뷰티",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12995973797.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "33500",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12995973797"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Product",
+        "name": "코어 에센셜 리블루 수분 보습 세럼",
+        "category": "화장품·뷰티",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12995960618.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "39500",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12995960618"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Product",
+        "name": "코어 에센셜 리블루 토너",
+        "category": "화장품·뷰티",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12995930917.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "32000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12995930917"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "Product",
+        "name": "코어 에센셜 리블루 세트 4종, 토너+세럼+에멀전+크림",
+        "category": "화장품·뷰티",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12995771654.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "131000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12995771654"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "Product",
+        "name": "［쉼］온후 GX 분리 그래핀 온열매트 하이리빙 온열기",
+        "category": "건강·의료·온열",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12700748349.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "1790000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12700748349"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "Product",
+        "name": "Hools 훌스 음파 방석 케겔 운동 방석",
+        "category": "건강·의료·온열",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12674765475.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "799000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12674765475"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 30 오일스킬렛 전기냄비 전기 쿠커 멀티 전골 볶음 찜 겸용 가정용 캠핑용",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12604118710.jpg",
         "offers": {
           "@type": "Offer",
           "price": "950000",
@@ -732,13 +1626,156 @@
     },
     {
       "@type": "ListItem",
-      "position": 2,
+      "position": 10,
       "item": {
         "@type": "Product",
-        "name": "라파 402 VIP 골드",
-        "description": "식품의약품안전처 허가 3등급 의료기기(제허 04-1227호, 제조사 메디펄스 주식회사). 402개 저출력 레이저와 45℃ 온열 기능 복합. 슬관절 퇴행성 관절염(골관절염) 환자의 통증 완화(치료).",
-        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/rafa-402.jpg",
-        "brand": {"@type": "Brand", "name": "라파402"},
+        "name": "마마르떼 그랜드 오일스킬렛+믹싱볼3종 /뚜껑까지 316ti",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12604064794.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "4500000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12604064794"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "item": {
+        "@type": "Product",
+        "name": "쉼 온후 GX 싱글S 하이리빙온열기 그래핀 온열 찜질 패드",
+        "category": "건강·의료·온열",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12558331431.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "1440000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12558331431"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "item": {
+        "@type": "Product",
+        "name": "엔트리 커큐민 C3맥스 강황 추출물 4+1",
+        "category": "건강식품",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12531442207.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "400000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12531442207"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "item": {
+        "@type": "Product",
+        "name": "커큐민 강황 추출물",
+        "category": "건강식품",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12531425581.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "100000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12531425581"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 16양수3+1 316Ti 양수냄비 하이리빙 프리미엄 냄비",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12531387838.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "1500000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12531387838"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 20냄비 3+1 316ti",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12509374051.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "1650000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12509374051"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 믹싱볼3종셋트 3+1",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12509368716.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "654000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12509368716"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 믹싱볼 3종세트",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12509359511.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "218000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12509359511"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "item": {
+        "@type": "Product",
+        "name": "(특별행사) 316TI 마마르떼 마스터세트+24후라이팬추가+ 24찜기 스텐 인덕션 냄비세트",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/12217400333.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "2800000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/12217400333"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "item": {
+        "@type": "Product",
+        "name": "라파402VIP골드 슬관절 퇴행성관절염 레이저치료기",
+        "category": "건강·의료·온열",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/11966613486.jpg",
         "offers": {
           "@type": "Offer",
           "price": "1540000",
@@ -746,9 +1783,623 @@
           "url": "https://smartstore.naver.com/hiliving/products/11966613486"
         }
       }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "item": {
+        "@type": "Product",
+        "name": "1인가구 마마르떼 인덕션 냄비 세트 316ti 퍼스널+터너",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/11496848229.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "905000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/11496848229"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "item": {
+        "@type": "Product",
+        "name": "리쥬톡샷 불독살 이중턱 아이백 미간주름개선 미백케어",
+        "category": "화장품·뷰티",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/11450676019.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "265000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/11450676019"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "item": {
+        "@type": "Product",
+        "name": "리쥬톡샷 불독살 이중턱 미간 주름 개선 탄력 앰플 세럼",
+        "category": "화장품·뷰티",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/11419926121.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "99000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/11419926121"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "item": {
+        "@type": "Product",
+        "name": "리쥬톡샷 3개 불독살 이중턱 미간 주름 개선 탄력 앰플 세럼",
+        "category": "화장품·뷰티",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/11419916434.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "297000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/11419916434"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "item": {
+        "@type": "Product",
+        "name": "리쥬톡샷2개+엑샤뷰티(텐마지) 중주파 불독살 이중턱 미간주름개선",
+        "category": "화장품·뷰티",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/11419898536.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "490000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/11419898536"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "item": {
+        "@type": "Product",
+        "name": "메타엑티브13병",
+        "category": "건강식품",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/11419826224.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "720000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/11419826224"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "item": {
+        "@type": "Product",
+        "name": "메타엑티브6병",
+        "category": "건강식품",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/11419805703.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "310000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/11419805703"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "item": {
+        "@type": "Product",
+        "name": "메타엑티브 2병 L14 콤플렉스 50g 프로바이오틱스 포스트바이오틱스 엘포틴 유산균",
+        "category": "건강식품",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/11419784064.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "124000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/11419784064"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "item": {
+        "@type": "Product",
+        "name": "메타엑티브1 엘포틴 유산균",
+        "category": "건강식품",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/11419744624.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "62000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/11419744624"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "item": {
+        "@type": "Product",
+        "name": "316ti 마마르떼 그랜드마스터세트+믹싱볼 /뚜껑까지 316ti",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/11208463049.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "3600000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/11208463049"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 그랜드 마스터세트+믹싱볼3종 /뚜껑까지 316ti",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/11208447332.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "3600000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/11208447332"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 24 커버 316ti뚜껑 하이리빙 냄비 스테인리스 전용 뚜껑",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/9799480518.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "95000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/9799480518"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 28 돔형 커버(뚜껑) 하이리빙 냄비 316TI 스테인리스 주방조리용",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/9799460219.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "110000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/9799460219"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "item": {
+        "@type": "Product",
+        "name": "24뚜껑추가+ 1인 스텐 냄비 세트 마마르떼 316TI+터너증정",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/9799408133.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "1000000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/9799408133"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 퍼스널세트+터너 인덕션 냄비 세트",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/9799344779.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "905000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/9799344779"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "item": {
+        "@type": "Product",
+        "name": "(특별행사)316TI 마마르떼 마스터세트+24스티머",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/9799219751.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "2600000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/9799219751"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 MAMARTE 탈부착 짧은 핸들 X2ea",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8274932160.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "49000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8274932160"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 MAMARTE 탈부착 긴핸들",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8274916021.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "37000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8274916021"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 28궁중팬 웍 316Ti 하이리빙 프리미엄냄비 MAMARTE",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8274904751.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "570000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8274904751"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 24전골냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8274893001.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "560000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8274893001"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 24양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8274882905.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "610000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8274882905"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 41,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 16양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8274872705.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "500000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8274872705"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 20양수냄비 316Ti 하이리빙 프리미엄냄비 MAMARTE",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8274864001.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "550000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8274864001"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "item": {
+        "@type": "Product",
+        "name": "마마르떼 28프라이팬 하이리빙 후라이팬",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8274518423.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "570000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8274518423"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 44,
+      "item": {
+        "@type": "Product",
+        "name": "316ti 마마르떼 스타터세트 하이리빙냄비",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8176394556.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "1560000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8176394556"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 45,
+      "item": {
+        "@type": "Product",
+        "name": "(특별행사)316ti 마마르떼 마스터세트+16냄비+24찜기 9종",
+        "category": "주방·마마르떼",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8176109488.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "2800000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8176109488"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 46,
+      "item": {
+        "@type": "Product",
+        "name": "써큐케어 하이리빙 이불커버Q",
+        "category": "침구·생활",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8087823214.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "214000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8087823214"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 47,
+      "item": {
+        "@type": "Product",
+        "name": "하이리빙이불Q+커버Q 써큐케어 플래티늄 구스다운",
+        "category": "침구·생활",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8087749203.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "1198000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8087749203"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 48,
+      "item": {
+        "@type": "Product",
+        "name": "하이리빙이불S+커버S 써큐케어 플래티늄 구스다운",
+        "category": "침구·생활",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8087738467.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "1040000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8087738467"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 49,
+      "item": {
+        "@type": "Product",
+        "name": "하이리빙이불 써큐케어 플래티늄 구스다운S 폴란드산거위털이불",
+        "category": "침구·생활",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8087226738.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "860000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8087226738"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 50,
+      "item": {
+        "@type": "Product",
+        "name": "하이리빙이불 써큐케어 구스다운Q 폴란드산거위털이불",
+        "category": "침구·생활",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8087211190.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "990000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8087211190"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 51,
+      "item": {
+        "@type": "Product",
+        "name": "하이리빙이불 써큐케어 플래티늄 구스다운K",
+        "category": "침구·생활",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8086949865.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "1110000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8086949865"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 52,
+      "item": {
+        "@type": "Product",
+        "name": "하이리빙세탁전처리제 얼룩제거 흰옷 셔츠깃 찌든때",
+        "category": "침구·생활",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/8028685835.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "10200",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/8028685835"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 53,
+      "item": {
+        "@type": "Product",
+        "name": "하이리빙 멀티 돔 플러스 열 돔 사우나 찜질기",
+        "category": "건강·의료·온열",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/7958177868.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "1560000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/7958177868"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 54,
+      "item": {
+        "@type": "Product",
+        "name": "하이리빙수분크림 워터풀크림 리블루크림 물광크림 떼즈블랑 보습 살라키아마린 하와이 심층해양수 하이드레이팅 고분자 아쿠아포린 히아루론산",
+        "category": "화장품·뷰티",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/5023028900.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "35000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/5023028900"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 55,
+      "item": {
+        "@type": "Product",
+        "name": "닥터브라이트 홈 스케일링 이중 미세모 항균 살균 은나노 칫솔",
+        "category": "침구·생활",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/4979484708.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "12000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/4979484708"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 56,
+      "item": {
+        "@type": "Product",
+        "name": "위쎄네이처헤어스피드컬러 3종 저자극 윤기부여 모든모발 하이리빙염색약",
+        "category": "화장품·뷰티",
+        "image": "https://yosulsuper-ship-it.github.io/myliving/assets/products/4979459448.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "12000",
+          "priceCurrency": "KRW",
+          "url": "https://smartstore.naver.com/hiliving/products/4979459448"
+        }
+      }
     }
   ]
 }
+</script>
+
+<script>
+(function(){
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.p-card'));
+  var countEl = document.getElementById('catalogCount');
+  function apply(f){
+    var n = 0;
+    cards.forEach(function(c){
+      var show = (f === '전체' || c.getAttribute('data-cat') === f);
+      if (show) { c.removeAttribute('hidden'); n++; } else { c.setAttribute('hidden',''); }
+    });
+    chips.forEach(function(b){
+      var on = b.getAttribute('data-filter') === f;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (countEl) countEl.textContent = n;
+  }
+  chips.forEach(function(b){ b.addEventListener('click', function(){ apply(b.getAttribute('data-filter')); }); });
+})();
 </script>
 
 </body>
