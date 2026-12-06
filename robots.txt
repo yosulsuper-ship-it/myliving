@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yosulsuper-ship-it.github.io/myliving/sitemap.xml
